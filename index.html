@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Message For You ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ffe6ef,#fff8fb,#f6f9ff);
+min-height:100vh;padding:40px 20px;overflow-y:auto;color:#444}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.heart{position:absolute;color:#ff5b8f;opacity:.25;animation:float linear infinite}
+@keyframes float{from{transform:translateY(110vh)}to{transform:translateY(-120px)}}
+.card{max-width:900px;margin:auto;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);
+border-radius:24px;padding:50px;box-shadow:0 20px 50px rgba(0,0,0,.12);position:relative;z-index:2}
+h1{font-family:"Great Vibes",cursive;font-size:64px;color:#d6336c;text-align:center;margin-bottom:8px}
+.sub{text-align:center;color:#999;margin-bottom:35px}
+p{white-space:pre-line;line-height:2;font-size:18px}
+strong{color:#c2185b}
+.footer{text-align:right;margin-top:35px;font-style:italic;color:#777}
+@media(max-width:700px){.card{padding:28px}h1{font-size:48px}p{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<div class="card">
+<h1>Kavana ❤️</h1>
+<div class="sub">A message from my heart 💌</div>
+<p>
+❤️ <strong>I really love you.</strong>
+
+🥺 I can't sleep well since you told me <strong>"no."</strong> I know you may not like me, and I know you have a past. Ever since then, my mind has been restless. <strong>I'm not forcing you to accept my feelings.</strong> It's completely your choice, and <strong>I will respect whatever you decide.</strong>
+
+🌸 Can we try to understand each other? If you think it won't work, you can tell me directly that you're not interested. <strong>I promise I'll respect your decision</strong> without any hard feelings.
+
+💙 If you're not interested, you can forget about me. I don't judge you. You can talk to other people, go out with someone else, or choose not to message me. I won't question you or make you uncomfortable.
+
+💌 <strong>One more thing...</strong>
+
+If you're already committed to someone, <strong>please tell me the truth honestly.</strong> I promise I won't come into your life again or disturb you. I'll accept whatever you tell me, even if it's not the answer I was hoping for.
+
+🙏 <strong>All I ask is that you be honest with me.</strong> Please don't tell me something that isn't true.
+
+✨ I've been trying to tell you this for a long time. Even though we've never met, I wanted to tell you <strong>how I truly feel.</strong>
+
+🌹 <strong>No matter what your answer is, I sincerely wish you happiness.</strong>
+
+❤️ Take care of yourself... Always.
+</p>
+<div class="footer">— Charan 🤍</div>
+</div>
+<script>
+const c=document.getElementById('hearts');
+for(let i=0;i<40;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.textContent='❤';
+h.style.left=Math.random()*100+'%';
+h.style.fontSize=(12+Math.random()*24)+'px';
+h.style.animationDuration=(6+Math.random()*8)+'s';
+h.style.animationDelay=Math.random()*8+'s';
+c.appendChild(h);
+}
+</script>
+</body>
+</html>
+
